@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222715-EA6C-PrimeInfinitudeFromPrimeTimesPowerOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f08cc4bb0c811099e87b5a9f8e6ce0de902b686e4ab55c8c11107cb9b4779f3",
+      "source": {
+        "revision": "0937b07c45b3df56d06db11ada8dc0176a2a4621",
+        "path": "README.md",
+        "sha256": "594a0ec68ba74be8eb56bb6abea472f71cd8bd043ea7995b722ee2ecf16cead1",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Chapter B (Divisibility), printed p. 154, B46 “The largest prime factor of n”, opening paragraph, first infinitude question.",
+        "prior_credit": "Paul Erdős posed the question as reported by Richard K. Guy. Erdős Problems gives the formulation with a prime cofactor.\nRichard K. Guy 记载此问由 Paul Erdős 提出。《Erdős 问题》给出了含素因子的等价表述。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes $p$ for which some prime $q$ and some nonnegative integer $k$ satisfy $p = 2^k q + 1$?",
+          "title": "Infinitely many primes one more than a prime times a power of two?",
+          "value": "The formal statement asks whether a prime minus one has a prime factor with a power-of-two cofactor for infinitely many primes. The exponent can vary with the prime."
+        },
+        "zh": {
+          "statement": "是否有无穷多个素数 $p$，使得存在素数 $q$ 和非负整数 $k$，满足 $p = 2^k q + 1$？",
+          "title": "二的幂乘以素数再加一，能得到无穷多个素数吗？",
+          "value": "此命题刻画是否有无穷多个素数，其减一后除以某个素因子得到二的幂。指数可随素数变化。"
+        }
+      }
+    }
+  }
 }
